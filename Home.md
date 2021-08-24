@@ -1,0 +1,3 @@
+Welcome to the TalysLib wiki!
+
+This library is developed to automate routine operations with the [Talys](https://tendl.web.psi.ch/tendl_2019/talys.html)  code and use it for fast retrieving of the calculated nuclear reaction characteristics and/or nuclear structure data from the Talys database. Usage of the [ROOT](https://root.cern) provides various abilities in data visualization and evaluation. The nuclear model parameters could be adjusted to the experimental data sets using MINUIT package.   
